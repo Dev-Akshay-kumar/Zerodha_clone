@@ -14,7 +14,7 @@ import Footer from "../src/Components/Footer.jsx";
 import NotFound from "./Components/NotFound.jsx";
 
 createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
+  <BrowserRouter basename="/zerodha_clone">
     <NavBar />
     <Routes>
       <Route path="/" element={<HomePage />} />
